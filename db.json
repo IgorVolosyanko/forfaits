@@ -1,0 +1,39 @@
+{
+  "forfaits": [
+    {
+      "id": 1,
+      "nom": "Séjour à Paris",
+      "description": "Découvrez les monuments emblématiques de Paris, incluant la Tour Eiffel, le Louvre et une croisière sur la Seine.",
+      "prix": 1899,
+      "categorie": "Culture"
+    },
+    {
+      "id": 2,
+      "nom": "Vacances à Punta Cana",
+      "description": "Séjour tout inclus dans un complexe hôtelier en bord de mer avec plages de sable blanc.",
+      "prix": 2499,
+      "categorie": "Plage"
+    },
+    {
+      "id": "3",
+      "nom": "Aventure en Amazonie",
+      "description": "Expédition guidée au cœur de la jungle amazonienne avec hébergement écologique et activités d’exploration.",
+      "prix": 3299,
+      "categorie": "Aventure"
+    },
+    {
+      "id": "4",
+      "nom": "Safari en Afrique du Sud",
+      "description": "Safari photographique dans les réserves naturelles avec observation de la faune sauvage.",
+      "prix": 4599,
+      "categorie": "Aventure"
+    },
+    {
+      "id": "5",
+      "nom": "Croisière en Méditerranée",
+      "description": "Croisière de luxe visitant l’Italie, l’Espagne et la Grèce avec pension complète.",
+      "prix": 2799,
+      "categorie": "Culture"
+    }
+  ]
+}
